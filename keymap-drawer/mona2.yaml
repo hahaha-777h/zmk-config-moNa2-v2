@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - '-'
+  - DEL
   - H
   - J
   - K
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - /
-  - '='
+  - B
   - N
   - M
   - ','
@@ -188,7 +188,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '-', s: Sft+INT1}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -200,7 +200,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: Sft+-, s: Sft+;}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
