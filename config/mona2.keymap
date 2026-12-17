@@ -374,10 +374,12 @@
         };
 
         // 8: 設定（Tab＋Spc 同時長押し）— E で Windows モード ON/OFF（ON の間は長押し中 LED が青く光る）
+        //    右手内側の中段 = 再起動（スクロールが止まらないときの非常停止。右手側が再起動して 1〜2 秒で繋ぎ直される）
+        //    ※ 再起動は押した側の半分にしか効かないので、必ず右手側のキーに置くこと
         sys_layer {
             bindings = <
 &out OUT_USB     &out OUT_BLE &tog WIN &trans  &trans                                    &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4
-&trans           &trans    &trans    &trans    &trans                        &trans      &trans    &trans    &trans     &trans   &trans
+&trans           &trans    &trans    &trans    &trans                        &sys_reset  &trans    &trans    &trans     &trans   &trans
 &trans           &trans    &trans    &trans    &trans        &bootloader     &bootloader &trans    &trans    &trans     &trans   &bt BT_CLR
 &trans           &trans    &trans    &trans    &trans        &trans          &trans      &trans                                   &trans
             >;
